@@ -1,0 +1,11 @@
+    /*bg-success (verde)
+
+bg-danger (rojo)
+
+bg-warning (amarillo)
+
+bg-info (celeste)
+
+bg-dark (oscuro)
+
+bg-light (claro)*/

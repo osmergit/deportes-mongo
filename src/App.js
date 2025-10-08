@@ -1,23 +1,28 @@
-import logo from './logo.svg';
 import './App.css';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import {Futbolsala} from './deportes/Futbol.jsx';
+import { NavBarComp } from './deportes/NavBar.jsx';
+import {Baloncesto}  from './deportes/Baloncesto.jsx';
+import {Golf} from './deportes/Golf.jsx';
+import {Natacion} from './deportes/Natacion.jsx';
+import {Vaquitas} from './deportes/Vaquitas.jsx'
+import CrearAnimal from './deportes/CrearAnimal';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <BrowserRouter>
+                      <Routes>
+                                <Route path='/' element={ <NavBarComp />} >
+                                  <Route path='/futbol' element={ <Futbolsala />} />  
+                                  <Route path='/baloncesto' element={ <Baloncesto />} /> 
+                                  <Route path='/Golf' element={ <Golf />} /> 
+                                  <Route path='/natacion' element={ <Natacion />} />
+                                  <Route path='/vaquitas' element={ <Vaquitas />} /> 
+                                  <Route path='/crear' element={ <CrearAnimal />} />              
+                                </Route>
+                      </Routes>
+      </BrowserRouter>
     </div>
   );
 }
